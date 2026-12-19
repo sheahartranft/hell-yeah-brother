@@ -24,9 +24,9 @@ Tap **Play** and wait for the count-in. When a colored note crosses the matching
 | Gabe | J |
 | Zach | K |
 
-Perfect timing earns 100 points. A good hit earns 60. Every eight consecutive hits increases the multiplier up to 4×. A miss or an off-beat tap breaks the streak. Your browser remembers the last song you picked and your best score for each track when local storage is available.
+Perfect timing earns 100 points. A good hit earns 60. The meter beside the score fills with each hit. The 8th, 16th and 24th consecutive hits unlock 2×, 3× and 4× respectively. The new multiplier applies immediately to the hit that unlocks it. Points appear beneath the target. A miss or an off-beat tap breaks the streak. Your browser remembers the last song you picked and your best score for each track when local storage is available.
 
-Use the speaker to toggle sound. Pause with the pause button, Space, P or Escape. Switching tabs pauses the song.
+Use the speaker to toggle sound and hit vibrations on supported phones. Reduced motion also disables vibration and particle bursts. Pause with the pause button, Space, P or Escape. Switching tabs pauses the song.
 
 ## Run locally
 
