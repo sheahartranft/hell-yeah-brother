@@ -1,10 +1,17 @@
 # Hell Yeah Brother!
 
-[**Play in your browser**](https://sheahartranft.github.io/hell-yeah-brother/) · [Download version 1.0](https://github.com/sheahartranft/hell-yeah-brother/releases/tag/v1.0)
+[**Play in your browser**](https://sheahartranft.github.io/hell-yeah-brother/) · [Download version 1.1](https://github.com/sheahartranft/hell-yeah-brother/releases/tag/v1.1)
 
-![Shea, Michael, Gabe and Zach on stage](stage.png)
+![Shea, Michael, Gabe and Zach on stage with The Counts of Monte Cristo selected](stage.png)
 
-A four-lane rhythm game with a 42-second original rock track, 77 notes and four pixel-art guitarists inspired by the brothers in the “Hell Yeah Brother” GIF.
+Play guitar with four pixel-art brothers on your phone or keyboard. Tap the song title or use the left and right arrow keys to switch tracks.
+
+| Song | Length | Tempo | Notes |
+| --- | ---: | ---: | ---: |
+| The Counts of Monte Cristo | 2:28 | 130 BPM | 276 |
+| Hell Yeah Brother! | 0:42 | 120 BPM | 77 |
+
+In **The Counts of Monte Cristo**, listen for the verse that names each brother. His lane gets a note when you hear his name. The final chord rings out over the score screen.
 
 ## How to play
 
@@ -17,12 +24,12 @@ Tap **Play** and wait for the count-in. When a colored note crosses the matching
 | Gabe | J |
 | Zach | K |
 
-Perfect timing earns 100 points. A good hit earns 60. Every eight consecutive hits increases the multiplier up to 4×. A miss or an off-beat tap breaks the streak. Your best score stays in the current browser when local storage is available.
+Perfect timing earns 100 points. A good hit earns 60. Every eight consecutive hits increases the multiplier up to 4×. A miss or an off-beat tap breaks the streak. Your browser remembers the last song you picked and your best score for each track when local storage is available.
 
 Use the speaker to toggle sound. Pause with the pause button, Space, P or Escape. Switching tabs pauses the song.
 
 ## Run locally
 
-Open the downloaded HTML in a desktop browser. For phones, open the play link in Safari or Chrome. To serve a local copy, run `python3 -m http.server 8000` from this directory and open `http://localhost:8000/`.
+Download **Source code (zip)** from the release, extract it and open `index.html` in a desktop browser. On phones, open the play link in Safari or Chrome.
 
-The whole game is in `index.html`. Canvas draws the sprites and stage, and Web Audio synthesizes the soundtrack. No external assets, libraries, analytics or build step.
+The game fits in one HTML file. Canvas draws the performers and stage. Web Audio plays the embedded recording of “The Counts of Monte Cristo” (credited to mirthfulmusicteacher650 in the MP3) and synthesizes the original track. No external assets, libraries, analytics or build step.
